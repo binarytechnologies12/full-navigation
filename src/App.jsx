@@ -6,6 +6,8 @@ import Contact from './pages/Contact'
 import Services from './pages/Services'
 import About from './pages/About'
 import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+
 
 function App() {
  
@@ -21,6 +23,8 @@ function App() {
       <Route path='services' element={<Services/>}/>
       <Route path='about' element={<About/>}/>
     </Routes>
+    <Footer/>
+   
     
     </BrowserRouter>
       
